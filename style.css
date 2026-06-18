@@ -167,7 +167,7 @@ section .main-container{
 }
 .content h1 span{
     color: #b74b4b;
-    text-shadow: 0 0 10px #b74b4b;
+    text-shadow: 0 0 3px #b74b4b;
 }
 .content .typewriter{
     font-size: clamp(1rem,1rem + 5vw,2.5rem);
@@ -175,7 +175,7 @@ section .main-container{
 }
 .content .typewriter-text{
     color: #b74b4b;
-    text-shadow: 0 0 15px #b74b4b;
+    text-shadow: 0 0 3px #b74b4b;
 }
 .typewriter-text::after{
     content: "|";
@@ -285,7 +285,7 @@ section .title span::after{
     width: 55%;
 }
 section .topic{
-    color: white;
+    color: #b74b4b;
     font-size: 25px;
     font-weight: 500;
     margin-bottom: 10px;
@@ -342,6 +342,7 @@ section .button button:hover{
 }
 .num sup{
     font-size: 0.5em;
+    color: #b74b4b;
 }
 .skills .skills-details .experience{
     display: flex;
@@ -349,7 +350,7 @@ section .button button:hover{
     margin: 0 10px;
 }
 .skills-details .experience .num{
-    color: white;
+    color: #b74b4b;
     font-size: 80px;
 }
 .skills-details .experience .exp{
@@ -396,7 +397,7 @@ section .button button:hover{
     transition: all 0.4s ease;
 }
 .services .boxes .box:hover{
-    background: #b74b4b;
+    background: #383737;
     color: #fff;
 }
 .services .boxes .box .icon{
@@ -439,7 +440,7 @@ section .button button:hover{
     margin-bottom: 30px;
     color: #b74b4b;
     font-size: 2rem;
-    text-shadow: 0 0 10px #b74b4b;
+    text-shadow: 0 0 3px #b74b4b;
 }
 .contact form{
     display: flex;
@@ -458,7 +459,7 @@ section .button button:hover{
 .input-box input,
 .input-box textarea{
     width: 100%;
-    padding: 3px;
+    padding: 4px;
     border: 1px solid #b74b4b;
     border-radius: 10px;
     background: transparent;
@@ -504,7 +505,7 @@ section .button button:hover{
     margin: auto;
 }
 footer{
-    background: #b74b4b;
+    background: #525151;
     padding: 10px 0;
     text-align: center;
     font-family: 'Poppins',sans-serif;
