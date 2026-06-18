@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responive Portfolio Website</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- navigation menu -->
+    <nav>
+      <div class="nav-container">
+        <div class="logo" data-aos="zoom-in" data-aos-duration="1500">
+          <span>Varshitha</span>
+        </div>
+        <div class="links">
+          <div
+            class="link"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="100"
+          >
+            <a href="#home">Home</a>
+          </div>
+          <div
+            class="link"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="200"
+          >
+            <a href="#about">About</a>
+          </div>
+          <div
+            class="link"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="300"
+          >
+            <a href="#skills">Skills</a>
+          </div>
+          <div
+            class="link"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="400"
+          >
+            <a href="#services">Projects</a>
+          </div>
+          <div
+            class="link"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="500"
+          >
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+      </div>
+      <div class="dropdown">
+        <div class="links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+          <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+        </div>
+      </div>
+    </nav>
+    <!-- Home section -->
+    <section id="home">
+      <div class="main-container">
+        <div class="image" data-aos="zoom-out" data-aos-duration="1500">
+          <img src="main.jpg" alt="" />
+        </div>
+        <div class="content">
+          <h1
+            data-aos="fade-left"
+            data-aos-duration="1500"
+            data-aos-delay="700"
+          >
+            Hey I'm
+            <span>Varshitha Vecha</span>
+          </h1>
+          <div
+            class="typewriter"
+            data-aos="fade-right"
+            data-aos-duration="1500"
+            data-aos-delay="900"
+          >
+            I'm a
+            <span class="typewriter-text"></span>
+            <label for=""></label>
+          </div>
+          <p
+            data-aos="flip-down"
+            data-aos-duration="1500"
+            data-aos-delay="1100"
+          >
+            Crafting scalable applications and solving real-world problems through technology.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://github.com/VarshithaVecha"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1300"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="https://wa.me/919963471108"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1400"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/varshithavecha"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1500"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/varshitha_shetty._?igsh=MWVmMWp6Y2hmaXNiZg=="
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1600"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+          <div
+            class="btn"
+            data-aos="zoom-in"
+            data-aos-duration="1500"
+            data-aos-delay="1800"
+          >
+            <a href="#contact">
+                <button>Hire Me</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About section -->
+    <section class="about" id="about">
+      <div class="content">
+        <div class="title" data-aos="fade-up" data-aos-duration="1500">
+          <span>About Me</span>
+        </div>
+        <div class="about-details">
+          <div
+            class="left"
+            data-aos="fade-right"
+            data-aos-duration="1500"
+            data-aos-delay="200"
+          >
+            <img src="main1.jpg" alt="" />
+          </div>
+          <div class="right">
+            <div
+              class="topic"
+              data-aos="fade-left"
+              data-aos-duration="1500"
+              data-aos-delay="200"
+            >
+              Software Is My Passion
+            </div>
+            <p
+              data-aos="fade-down"
+              data-aos-duration="1500"
+              data-aos-delay="300"
+            >
+              I'm a passionate Computer Science Engineering student at VIT-AP University with a strong interest in software development and problem-solving. I enjoy building innovative applications using Java and modern web technologies, and I'm always eager to learn, grow, and create impactful solutions.
+            </p>
+            <div
+              class="button"
+              data-aos="zoom-in-right"
+              data-aos-duration="1500"
+              data-aos-delay="400"
+            >
+              <a href="resume.pdf">
+                <button>View Resume</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Skills section -->
+    <section class="skills" id="skills">
+      <div class="content">
+        <div class="title" data-aos="fade-up" data-aos-duration="1200">
+          <span>My Skills</span>
+        </div>
+        <div class="skills-details">
+          <div class="text">
+            <div
+              class="topic"
+              data-aos="fade-right"
+              data-aos-duration="1200"
+              data-aos-delay="200"
+            >
+              Skills Reflects Our Knowledge
+            </div>
+            <p
+              data-aos="fade-right"
+              data-aos-duration="1200"
+              data-aos-delay="400"
+            >
+              I believe skills are best demonstrated through building and solving. Through academic projects, certifications, and real-world applications, I have developed a strong foundation in software development, problem-solving, and modern technologies while continuously striving to learn and improve.
+            </p>
+            <div
+              class="experience"
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="600"
+            >
+              <div class="num">500<sup>+</sup></div>
+              <div class="exp">
+                DSA <br />
+                Problems Solved
+              </div>
+            </div>
+          </div>
+          <div class="boxes">
+            <div class="box">
+              <div
+                class="topic"
+                data-aos="fade-right"
+                data-aos-duration="1200"
+                data-aos-delay="150"
+              >
+                Java
+              </div>
+              <div
+                class="per"
+                data-aos="zoom-in"
+                data-aos-duration="1200"
+                data-aos-delay="300"
+              >
+                85%
+              </div>
+            </div>
+            <div class="box">
+              <div
+                class="topic"
+                data-aos="fade-left"
+                data-aos-duration="1200"
+                data-aos-delay="150"
+              >
+                DSA
+              </div>
+              <div
+                class="per"
+                data-aos="zoom-in"
+                data-aos-duration="1200"
+                data-aos-delay="300"
+              >
+                70%
+              </div>
+            </div>
+            <div class="box">
+              <div
+                class="topic"
+                data-aos="fade-right"
+                data-aos-duration="1200"
+                data-aos-delay="450"
+              >
+                SQL
+              </div>
+              <div
+                class="per"
+                data-aos="zoom-in"
+                data-aos-duration="1200"
+                data-aos-delay="600"
+              >
+                80%
+              </div>
+            </div>
+            <div class="box">
+              <div
+                class="topic"
+                data-aos="fade-left"
+                data-aos-duration="1200"
+                data-aos-delay="450"
+              >
+                Web technologies
+              </div>
+              <div
+                class="per"
+                data-aos="zoom-in"
+                data-aos-duration="1200"
+                data-aos-delay="600"
+              >
+                75%
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Service section -->
+    <section class="services" id="services">
+      <div class="content">
+        <div class="title" data-aos="fade-up" data-aos-duration="1200">
+          <span>My Projects</span>
+        </div>
+        <div class="boxes">
+          <div
+            class="box"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="200"
+          >
+            <div class="icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <div class="topic">Heart Disease Detection</div>
+            <p>
+              Developed a CNN-based machine learning model using Python, TensorFlow, and Keras to classify heart disease into multiple categories with 79.37% accuracy.
+            </p>
+          </div>
+          <div
+            class="box"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="400"
+          >
+            <div class="icon">
+              <i class="fas fa-money-bill-wave"></i>
+            </div>
+            <div class="topic">Personal Finance Tracker</div>
+            <p>
+              Developed a full-stack Personal Finance Tracker using the MERN stack to help users manage their income and expenses efficiently. Designed a responsive and user-friendly interface with real-time transaction tracking, providing a seamless experience across different devices.
+            </p>
+          </div>
+          <div
+            class="box"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="600"
+          >
+            <div class="icon">
+              <i class="fas fa-film"></i>
+            </div>
+            <div class="topic">Netflix Clone</div>
+            <p>
+              Built a Netflix Clone using React.js and Firebase with secure user authentication and a responsive user interface. Integrated real-time data handling to deliver dynamic movie content and an engaging streaming experience.
+            </p>
+          </div>
+          <div
+            class="box"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="800"
+          >
+            <div class="icon">
+              <i class="fas fa-car"></i>
+            </div>
+            <div class="topic">Voice Controlled Car</div>
+            <p>
+              Designed and implemented a Voice-Controlled Car using Arduino and Bluetooth technology, allowing the vehicle to execute voice-based commands through a mobile application. The project showcases the integration of embedded systems, wireless communication, and automation.
+            </p>
+          </div>
+          <div
+            class="box"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="1000"
+          >
+            <div class="icon">
+              <i class="fas fa-user-shield"></i>
+            </div>
+            <div class="topic">Child Surveillance</div>
+            <p>
+              Developed ChildSurveillance, a unified deep learning framework for real-time child safety and monitoring. The system integrates face recognition, age estimation, activity monitoring, criminal detection, and behavior analysis to identify potential threats and ensure child safety in schools, playgrounds, and public spaces.
+            </p>
+          </div>
+          <div
+            class="box"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="1200"
+          >
+            <div class="icon">
+              <i class="fas fa-eye"></i>
+            </div>
+            <div class="topic">Vision Guard</div>
+            <p>
+              Built an intelligent surveillance and security system using YOLOv8, Flask, and OpenCV to perform real-time video analysis and object detection. The application detects potential threats, triggers automated alerts, and enables live monitoring through a user-friendly web interface.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact section -->
+    <section class="contact" id="contact">
+      <div class="content">
+        <div class="title" data-aos="fade-up" data-aos-duration="1500">
+          <span>Contact Me</span>
+        </div>
+        <div class="contact-container" data-aos="zoom-in" data-aos-duration="1500">
+          <h2 data-aos="fade-down" data-aos-duration="1200" data-aos-delay="200">I Look Forward To Connecting With You...</h2>
+          <form id="contact-form">
+            <div class="input-box" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="300">
+              <label>Name</label>
+              <input
+                type="text"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <div class="input-box" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="400">
+              <label>Email</label>
+              <input
+                type="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+            <div class="input-box" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="500">
+              <label>Phone</label>
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Enter your phone number"
+              />
+            </div>
+            <div class="input-box" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="600">
+              <label>Any Questions / Comments</label>
+              <textarea
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="700">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- Footer Section -->
+    <footer>
+      <div class="text">
+        <span
+          >Created By
+          <a href="#">varshitha</a>
+          | &#169; 2026 All Rights Reserved
+        </span>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ offset: 0 });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+       emailjs.init("cu_hA58BNvJxOrmTm");
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
